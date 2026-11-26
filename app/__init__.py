@@ -1,0 +1,1 @@
+"""Clipboard Snippet Tray package."""
